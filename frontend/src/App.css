@@ -1,0 +1,25 @@
+.app-title {
+  margin: 6px 0 14px;
+  text-align: center;
+}
+
+.app-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.app-nav {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.app-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
